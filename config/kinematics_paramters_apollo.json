@@ -1,0 +1,291 @@
+{
+    "arm_info": [
+        {
+            "arm_type": "left_arm",
+            "base_in_world": {
+                "rotation_rad": [
+                    0,
+                    0,
+                    0
+                ],
+                "translation_m": [
+                    0,
+                    0.3,
+                    0
+                ]
+            },
+            "ftsensor_in_flange": {
+                "rotation_rad": [
+                    0,
+                    0,
+                    3.1415926
+                ],
+                "translation_m": [
+                    0,
+                    0,
+                    0.025
+                ]
+            },
+            "hardware_version": "0001507003  x86J1900",
+            "joints": [
+                {
+                    "a_m": 0.0015051281737625552,
+                    "alpha_rad": -0.0003388659157326123,
+                    "d_m": 0.2877954985882086,
+                    "index": 1,
+                    "joint_limits_rad": {
+                        "max": 4.53785605518526,
+                        "min": -1.39626340159546
+                    },
+                    "joint_type": "revolute",
+                    "max_joint_deviation_rad": 0.08726,
+                    "name": "left_joint1",
+                    "theta_rad": -0.0004817309858920315
+                },
+                {
+                    "a_m": -0.0002058602866949493,
+                    "alpha_rad": -1.5723428380055355,
+                    "d_m": 0.00015266054948271892,
+                    "index": 2,
+                    "joint_limits_rad": {
+                        "max": 2.23402144255274,
+                        "min": -2.23402144255274
+                    },
+                    "joint_type": "revolute",
+                    "max_joint_deviation_rad": 0.08726,
+                    "name": "left_joint2",
+                    "theta_rad": 0.0040012164850727824
+                },
+                {
+                    "a_m": 0.0004231131236083428,
+                    "alpha_rad": 1.5717782776076963,
+                    "d_m": 0.3004437727489631,
+                    "index": 3,
+                    "joint_limits_rad": {
+                        "max": 1.39626340159546,
+                        "min": -4.53785605518526
+                    },
+                    "joint_type": "revolute",
+                    "max_joint_deviation_rad": 0.08726,
+                    "name": "left_joint3",
+                    "theta_rad": 0.0269858655896545
+                },
+                {
+                    "a_m": 0.0550798947599414,
+                    "alpha_rad": 1.5709646464353109,
+                    "d_m": 0.0008194197315858321,
+                    "index": 4,
+                    "joint_limits_rad": {
+                        "max": 1.06465084371654,
+                        "min": -3.22885911618951
+                    },
+                    "joint_type": "revolute",
+                    "max_joint_deviation_rad": 0.08726,
+                    "name": "left_joint4",
+                    "theta_rad": 0.0015733386066452343
+                },
+                {
+                    "a_m": -0.05428224195252898,
+                    "alpha_rad": -1.5742925047869696,
+                    "d_m": 0.2726325280519029,
+                    "index": 5,
+                    "joint_limits_rad": {
+                        "max": 2.96705972839036,
+                        "min": -2.96705972839036
+                    },
+                    "joint_type": "revolute",
+                    "max_joint_deviation_rad": 0.08726,
+                    "name": "left_joint5",
+                    "theta_rad": -0.009274882796917235
+                },
+                {
+                    "a_m": 0.0008688977537674686,
+                    "alpha_rad": -1.5871591171851023,
+                    "d_m": 0.0011302618977682356,
+                    "index": 6,
+                    "joint_limits_rad": {
+                        "max": 2.37364778271229,
+                        "min": -2.37364778271229
+                    },
+                    "joint_type": "revolute",
+                    "max_joint_deviation_rad": 0.08726,
+                    "name": "left_joint6",
+                    "theta_rad": 0.010027467941259756
+                },
+                {
+                    "a_m": -0.0008165798738968506,
+                    "alpha_rad": 1.5714029918530632,
+                    "d_m": 0.1431304303935824,
+                    "index": 7,
+                    "joint_limits_rad": {
+                        "max": 6.10865,
+                        "min": -6.10865
+                    },
+                    "joint_type": "revolute",
+                    "max_joint_deviation_rad": 0.08726,
+                    "name": "left_joint7",
+                    "theta_rad": 0.007646230776430729
+                }
+            ],
+            "software_version": "813778ee262024-11-28",
+            "tcp_in_flange": {
+                "rotation_rad": [
+                    -2.4625869,
+                    1.36306194,
+                    -2.39452111
+                ],
+                "translation_m": [
+                    0.19962149,
+                    0.086779167,
+                    0.0703656387
+                ]
+            },
+            "uuid": "00:e0:4c:68:00:43"
+        },
+        {
+            "arm_type": "right_arm",
+            "base_in_world": {
+                "rotation_rad": [
+                    0,
+                    0,
+                    0
+                ],
+                "translation_m": [
+                    0,
+                    0,
+                    0
+                ]
+            },
+            "ftsensor_in_flange": {
+                "rotation_rad": [
+                    0,
+                    0,
+                    0
+                ],
+                "translation_m": [
+                    0,
+                    0,
+                    0.025
+                ]
+            },
+            "hardware_version": "0001607003  x86J1900",
+            "joints": [
+                {
+                    "a_m": 0.0011104412548815798,
+                    "alpha_rad": -0.0006699154932515154,
+                    "d_m": 0.2879132384647694,
+                    "index": 1,
+                    "joint_limits_rad": {
+                        "max": 1.39626340159546,
+                        "min": -4.53785605518526
+                    },
+                    "joint_type": "revolute",
+                    "max_joint_deviation_rad": 0.08726,
+                    "name": "right_joint1",
+                    "theta_rad": -0.0006454450889024696
+                },
+                {
+                    "a_m": -0.0015306033913874422,
+                    "alpha_rad": 1.5713086135092496,
+                    "d_m": -0.00013480691044138508,
+                    "index": 2,
+                    "joint_limits_rad": {
+                        "max": 2.23402144255274,
+                        "min": -2.23402144255274
+                    },
+                    "joint_type": "revolute",
+                    "max_joint_deviation_rad": 0.08726,
+                    "name": "right_joint2",
+                    "theta_rad": 0.01766672192632096
+                },
+                {
+                    "a_m": 0.0009864085340559785,
+                    "alpha_rad": -1.5693417876653397,
+                    "d_m": 0.3006998873664968,
+                    "index": 3,
+                    "joint_limits_rad": {
+                        "max": 4.53785605518526,
+                        "min": -1.39626340159546
+                    },
+                    "joint_type": "revolute",
+                    "max_joint_deviation_rad": 0.08726,
+                    "name": "right_joint3",
+                    "theta_rad": -0.0074639576546763975
+                },
+                {
+                    "a_m": 0.05426801179386452,
+                    "alpha_rad": -1.5763448436635845,
+                    "d_m": 4.552354315941697e-05,
+                    "index": 4,
+                    "joint_limits_rad": {
+                        "max": 3.22885911618951,
+                        "min": -1.06465084371654
+                    },
+                    "joint_type": "revolute",
+                    "max_joint_deviation_rad": 0.08726,
+                    "name": "right_joint4",
+                    "theta_rad": 0.011795342174325513
+                },
+                {
+                    "a_m": -0.055556087753154425,
+                    "alpha_rad": 1.5731106669250503,
+                    "d_m": 0.2722357577065295,
+                    "index": 5,
+                    "joint_limits_rad": {
+                        "max": 2.96705972839036,
+                        "min": -2.96705972839036
+                    },
+                    "joint_type": "revolute",
+                    "max_joint_deviation_rad": 0.08726,
+                    "name": "right_joint5",
+                    "theta_rad": -0.04335205905502383
+                },
+                {
+                    "a_m": -7.818739019181052e-05,
+                    "alpha_rad": 1.5883726892912111,
+                    "d_m": 0.000688321145842481,
+                    "index": 6,
+                    "joint_limits_rad": {
+                        "max": 2.37364778271229,
+                        "min": -2.37364778271229
+                    },
+                    "joint_type": "revolute",
+                    "max_joint_deviation_rad": 0.08726,
+                    "name": "right_joint6",
+                    "theta_rad": 0.004506677435402307
+                },
+                {
+                    "a_m": -0.0004224364752020381,
+                    "alpha_rad": -1.5688065014784878,
+                    "d_m": 0.1432690227147529,
+                    "index": 7,
+                    "joint_limits_rad": {
+                        "max": 1.39626340159546,
+                        "min": -4.53785605518526
+                    },
+                    "joint_type": "revolute",
+                    "max_joint_deviation_rad": 0.08726,
+                    "name": "right_joint7",
+                    "theta_rad": 0.0004874466514456102
+                }
+            ],
+            "software_version": "813778ee262024-11-28",
+            "tcp_in_flange": {
+                "rotation_rad": [
+                    -0.2682932019,
+                    -1.566290617,
+                    2.905015707
+                ],
+                "translation_m": [
+                    0.211,
+                    -0.115,
+                    0.188
+                ]
+            },
+            "uuid": "04:2b:58:09:41:1b"
+        }
+    ],
+    "arm_name": "fue_dual_arm",
+    "collision_sensitivity": 80,
+    "version": "0.0.1"
+}

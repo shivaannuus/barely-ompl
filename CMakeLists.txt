@@ -7,6 +7,9 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 set(TargetName ${PROJECT_NAME}_${PROJECT_VERSION})
 find_package(ompl REQUIRED)
 find_package(fcl REQUIRED)
+find_package(orocos_kdl REQUIRED)
+find_package(glog REQUIRED)
+find_package(Eigen3 REQUIRED)
 
 # main
 add_executable(${TargetName}
@@ -44,4 +47,25 @@ target_link_libraries(${TargetName}_gptworks PRIVATE
 target_include_directories(${TargetName}_gptworks PRIVATE 
     /usr/include/ompl-1.5
     /usr/include/eigen3
+)
+
+# a new start from kdl
+add_executable(${TargetName}_kdl
+    model/KdlArmModel.cpp
+    model/ModelDefs.cpp
+    test/TestArmModel.cpp
+)
+
+target_include_directories(${TargetName}_kdl PRIVATE
+    ./
+    # nlohmann/ 
+    config_reader/
+    model/
+    test/
+    /usr/include/eigen3
+)
+
+target_link_libraries(${TargetName}_kdl PRIVATE
+    orocos-kdl
+    glog    
 )
